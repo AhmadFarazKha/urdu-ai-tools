@@ -1,6 +1,6 @@
 # Urdu AI Tools — free document tools for Pakistan & the Gulf
 
-17 free, private, browser-only tools: Roman Urdu converter, Urdu keyboard, amount in words (PKR/AED/SAR), invoice & salary slip generators, CV builder, CNIC/passport photo resize, image compressor, private PDF merge, images-to-PDF, zakat, gratuity, salary tax, land converter, Hijri converter, word counter.
+27 free, private, browser-only tools. Batch 2 (demand audit 2026-12-25): compress PDF to 100KB/1MB, background remover full-size, PDF to Word, image-to-text OCR English+Urdu, InPage to Unicode, split PDF, PDF to JPG, QR generator (WhatsApp/Wi-Fi), CNIC both-sides one page + signature KB resize, PTA tax calculator. Plus: Roman Urdu converter, Urdu keyboard, amount in words (PKR/AED/SAR), invoice & salary slip generators, CV builder, CNIC/passport photo resize, image compressor, private PDF merge, images-to-PDF, zakat, gratuity, salary tax, land converter, Hijri converter, word counter. Homepage ordered by demand.
 
 No signup. Files never leave the user's device. Urdu/English toggle, SEO page per tool, sitemap, structured data.
 
