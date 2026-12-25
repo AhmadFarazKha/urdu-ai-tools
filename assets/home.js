@@ -76,4 +76,30 @@
  const top=$('toTop');
  addEventListener('scroll',()=>top.classList.toggle('show',scrollY>600),{passive:true});
  top.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+ // colorful upgrade: marquee, tiles, modal preview, toast, ripple, skeleton, surprise
+ const track=$('marqueeTrack');
+ if(track){const names=cards.slice(0,14).map(c=>c.querySelector('h3').textContent);track.innerHTML=[...names,...names].map(n=>'<span>✦ '+n+'</span>').join('');}
+ function toast(msg){const b=$('toastBody');if(b)b.textContent=msg;const el=$('liveToast');
+  if(el&&window.bootstrap)bootstrap.Toast.getOrCreateInstance(el,{delay:2600}).show();}
+ document.querySelectorAll('.cat-tile').forEach(t=>t.onclick=()=>{const f=t.dataset.jump;
+  document.querySelectorAll('.chip').forEach(x=>{if(x.dataset.filter===f)x.click();});
+  document.getElementById('tools').scrollIntoView({behavior:'smooth'});toast('Showing '+f+' tools');});
+ document.querySelectorAll('.ripple,.btn,.chip,.cat-tile').forEach(el=>el.addEventListener('pointerdown',e=>{
+  const r=el.getBoundingClientRect();el.style.setProperty('--rx',((e.clientX-r.left)/r.width*100)+'%');
+  el.style.setProperty('--ry',((e.clientY-r.top)/r.height*100)+'%');}));
+ cards.forEach(c=>{const b=document.createElement('button');b.type='button';b.className='preview-btn';b.textContent='👁 Preview';
+  b.onclick=e=>{e.preventDefault();e.stopPropagation();
+   $('modalTitle').textContent=c.querySelector('h3').textContent;
+   $('modalIcon').textContent=c.querySelector('.icon').textContent;
+   $('modalDesc').textContent=c.querySelectorAll('p')[1]?.textContent||'';
+   $('modalUrdu').textContent=c.querySelector('.urdu')?.textContent||'';
+   $('modalOpen').href=c.getAttribute('href');
+   if(window.bootstrap)bootstrap.Modal.getOrCreateInstance($('toolModal')).show();};
+  c.appendChild(b);});
+ const surprise=$('surpriseBtn');if(surprise)surprise.onclick=()=>{const c=cards[Math.floor(Math.random()*cards.length)];
+  toast('🎲 '+c.querySelector('h3').textContent);setTimeout(()=>location.href=c.getAttribute('href'),650);};
+ const sk=$('skeleton');if(sk)setTimeout(()=>sk.remove(),650);
+ setTimeout(()=>toast('🎉 27 free tools — no signup, files stay private!'),900);
 })();
+
