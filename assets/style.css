@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Nastaliq Urdu',sans-serif;background:#f6f8f7;color:#10231c;line-height:1.6}
+a{color:#047857;text-decoration:none}header{background:linear-gradient(135deg,#064e3b,#047857 55%,#0ea5a4);color:#fff;padding:18px 20px}
+.wrap{max-width:1120px;margin:auto;padding:0 18px}.brand{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-size:26px;font-weight:900;color:#fff}.logo span{color:#fde68a}.tag{opacity:.92}.btn{background:#f59e0b;color:#111827;border:0;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;display:inline-block}
+.btn2{background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}
+.hero{padding:44px 0 26px}.hero h1{font-size:clamp(32px,6vw,58px);line-height:1.12;margin:0 0 12px}.hero p{font-size:19px;max-width:780px}
+.search{width:100%;padding:16px 20px;border-radius:16px;border:2px solid #d1fae5;font-size:18px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:10px 0 36px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:20px;padding:20px;box-shadow:0 8px 24px rgba(6,78,59,.06);transition:.2s}.card:hover{transform:translateY(-3px);border-color:#6ee7b7}
+.icon{font-size:34px}.card h3{margin:8px 0 4px;color:#064e3b}.card p{margin:0;color:#475569}
+main{padding:28px 0 50px}.tool{background:#fff;border-radius:24px;padding:26px;border:1px solid #e5e7eb;box-shadow:0 10px 30px rgba(6,78,59,.07)}
+label{font-weight:700;display:block;margin:14px 0 6px}input,textarea,select{width:100%;padding:13px 15px;border:1.5px solid #cbd5e1;border-radius:14px;font-size:17px;background:#fff}
+textarea{min-height:150px}.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.out{background:#ecfdf5;border:1.5px dashed #34d399;border-radius:16px;padding:18px;margin-top:18px;white-space:pre-wrap;word-break:break-word;font-size:18px}
+.urdu{font-family:'Noto Nastaliq Urdu',serif;line-height:2.2;direction:rtl;text-align:right}
+[dir=rtl] body{text-align:right}.faq{background:#fff;border-radius:20px;padding:22px;margin-top:20px;border:1px solid #e5e7eb}
+footer{background:#064e3b;color:#d1fae5;padding:30px 0;margin-top:20px}footer a{color:#fde68a}
+.kbd button{margin:3px;padding:10px 13px;border-radius:10px;border:1px solid #a7f3d0;background:#ecfdf5;font-size:19px;cursor:pointer}
+@media print{header,footer,.noprint,.faq{display:none}.tool{box-shadow:none;border:0}}
