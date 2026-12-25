@@ -1,15 +1,44 @@
 {
- "name": "Urdu AI Tools",
- "short_name": "UrduAITools",
- "start_url": ".",
+ "name": "Urdu AI Tools — Free PDF, Photo & Urdu Tools",
+ "short_name": "Urdu AI Tools",
+ "description": "27 free Urdu and English document tools: compress PDF, background remover, Roman Urdu converter, CNIC photo resize, calculators. Private, no signup.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
  "display": "standalone",
+ "orientation": "portrait",
  "background_color": "#064e3b",
  "theme_color": "#047857",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "utilities",
+  "productivity"
+ ],
  "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
   {
    "src": "icon.svg",
    "sizes": "any",
-   "type": "image/svg+xml"
+   "type": "image/svg+xml",
+   "purpose": "any"
   }
  ]
 }
