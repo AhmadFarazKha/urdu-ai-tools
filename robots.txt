@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmadfarazkha.github.io/urdu-ai-tools/sitemap.xml
